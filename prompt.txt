@@ -1,0 +1,14 @@
+Fastest Top-10 Word Frequency Sprint in Node (make.fun competition
+u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636).
+
+Write main.ts, Node.js 22 standard library only, no network. For each
+test it reads the single .in file in MAKEFUN_INPUT_DIR (fallback
+/input): ASCII text, lowercase words a-z separated by whitespace
+(spaces, tabs, LFs, CRs, in runs, possibly at either end). It writes
+the ten most frequent words to the matching .out file in
+MAKEFUN_OUTPUT_DIR (fallback /output), one per line as "<word>
+<count>", count descending then word lexicographically ascending;
+fewer than ten distinct words means all of them. Hidden tests are
+0.8-4 MB, words up to 3,000 letters sharing 2,999-letter prefixes,
+counts past 65,535, hash-collision word pairs, ties at 10th place.
+Least total CPU wins; cap 1.5s per test including interpreter start.
